@@ -7,7 +7,7 @@ Kotlin, Jetpack Compose, Room, WorkManager. Android 8.0 (API 26) және ода
 | Қатысушы | Модуль | Репозиторий |
 |---|---|---|
 | Қалдарбек Берік | Frontend | https://github.com/berikkqw/alem-frontend |
-| Қайырбек Дарина | Деректер | қосылады |
+| Қайырбек Дарина | Деректер | https://github.com/kairbekva/alem-data |
 | Қанатұлы Ернұр | Карта және құрылғы | https://github.com/eric2454/alem-device |
 | Қанатұлы Қуат | Алгоритм және тест | https://github.com/DizzDer/alem-logic |
 
